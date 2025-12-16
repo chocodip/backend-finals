@@ -25,7 +25,8 @@ SECRET_KEY = "django-insecure-bzsbdq0j+mn&ye72xtsywo@3_p&4bwak&4j&0k#cchw_qpl8bo
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['backend-finals-6744.onrender.com','https://snack.expo.dev/@ianvenasquez/final-frontend?platform=android']
+
 
 
 # Application definition
@@ -53,7 +54,9 @@ MIDDLEWARE = [
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
 CORS_ALLOW_ALL_ORIGINS = True
-
+CORS_ALLOWED_ORIGINS = [
+    "https://snack.expo.dev",
+]
 ROOT_URLCONF = "backend.urls"
 
 TEMPLATES = [
